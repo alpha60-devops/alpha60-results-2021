@@ -6,7 +6,7 @@
     "wikidata_id": "Q29647346",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Money_Heist"
   },
-  "coverage_sha256": "00ce86cc6d497b730ccf3a60a0c7af5f05626c41baa856b2365069182b65a830",
+  "coverage_sha256": "f5a11f76670b33996b2d76a70541c77715034fa591715915b6153943225da579",
   "generated_at": "2026-09-10T16:32:01.628905+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/money-heist-05.1-data-ge-1080p.webp": "c46332d9e362442647e093fec8d32bc6bd9c419d57f325d5c8f76c8e17fcbe99",
     "docs/itemized/figures/money-heist-05.1-data-lt-1080p-4k.webp": "696cfd2eb56649303fe88f74dfbafc9f83c0cbb014467237347febd841ac32d8",
     "docs/itemized/figures/money-heist-05.1-data-lt-1080p.webp": "48bc4d483c951e20e09d9ef3fe023a42a570f88695fc9d5c131c3ace1862a533",
-    "docs/itemized/money-heist-05.1-sample-cache-audit.md": "b76096286454cecbaf9b807c2c964e2031d23a867b173a75e38d45a3d85ae1ae",
+    "docs/itemized/money-heist-05.1-sample-cache-audit.md": "3421cb0173775c00ffa0552d53ad43678574dbc369293110a2cde830c2821865",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

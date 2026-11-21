@@ -6,7 +6,7 @@
     "wikidata_id": "Q55605562",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Monday_(TV_series)"
   },
-  "coverage_sha256": "ba9329146e817c0a9202b8dda031feaed9cf2a30c1328db97952fdaf4534eef7",
+  "coverage_sha256": "5767a633237d199c30b0db1cc0524d1b728f0c6878d5e575e8940207b5cce90d",
   "generated_at": "2026-09-10T16:21:53.875713+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "black-monday-310",
   "published_files": {
     "data/csv/bytes/black-monday-310-cumulative-detail.2021-btiha-itemized-by-bytes.csv": "f86365a14a5a229ad4908e9a4f620d059157f8fdd3a34ba15e68a4616b3866d0",
-    "docs/itemized/black-monday-310-sample-cache-audit.md": "58f32db7ed79f72c2aaeda089ae1a52e3f163a7625b24d2953fa417b81e8b62e",
+    "docs/itemized/black-monday-310-sample-cache-audit.md": "731ba318b16220345b041bc2e36d5f5090ba07081c2e48403e87c11316f61996",
     "docs/itemized/figures/black-monday-310-carto-4k.webp": "9ccff6b0f822933c9e4e7c49af0da550fc285c5e880863ce086c07843ff21ae7",
     "docs/itemized/figures/black-monday-310-carto.png": "dfc4a73621eb1657199a284a07d67df86a3473806aa7c00a7b69944fa1462abc",
     "docs/itemized/figures/black-monday-310-cumulative-detail-btiha-itemized-by-bytes.svg": "8901e4042963b6fd65b6248ee1356ec0d61b9e7f4dcb3cab70b9fec9e28e292a",

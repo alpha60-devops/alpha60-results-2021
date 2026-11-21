@@ -6,7 +6,7 @@
     "wikidata_id": "Q106943100",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Me_You_Can%27t_See"
   },
-  "coverage_sha256": "69e397200992eb414694790b65c1ca958354a29ebbcb916b8e8fa2929ae636e2",
+  "coverage_sha256": "fa5f93b186580864d007cf27a2f10a72c930db2e07022aefa76cd1bb6adf268d",
   "generated_at": "2026-09-10T16:24:00.555005+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/me-you-cant-see-01-data-lt-1080p.webp": "171ec293d9d72ef2bec040122cb5af52016110610d7a6ef17e8a63814bad0cb5",
     "docs/itemized/figures/me-you-cant-see-01-downloads-by-day-day.svg": "1332b67396a6cadc29f1a860947383fb463a9329c1a6a7e33301737425500af2",
     "docs/itemized/figures/me-you-cant-see-01-downloads-by-week-me-you-cant-see-01-week.svg": "3424c78008cef8336323ff891a57f8cf9a0baf869b910e51efe5692f01fc7314",
-    "docs/itemized/me-you-cant-see-01-sample-cache-audit.md": "668f8841ef8a3483fbdf9dcb4dd495722ea235700c1cf888e02b10a9032a2ccf",
+    "docs/itemized/me-you-cant-see-01-sample-cache-audit.md": "bce80d4e2b3865159507d3c8313db0a4b02951303d868ac01c3507047e60b2f1",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

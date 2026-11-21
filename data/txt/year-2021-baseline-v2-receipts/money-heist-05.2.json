@@ -6,7 +6,7 @@
     "wikidata_id": "Q29647346",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Money_Heist"
   },
-  "coverage_sha256": "e9c9f54a16bb553a97397c7075e55100ea825041c49c1c236c962b8dae2b2ea3",
+  "coverage_sha256": "9593bda0ab59a04d139f33d9d725ea7554d469f6ef287d3ce07fadd69034a8db",
   "generated_at": "2026-09-10T16:29:42.303029+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/money-heist-05.2-data-ge-1080p.webp": "dc415e834a6f71dff3f9f4e79413949a262db4dd3c5a35dea3426b6b361a8908",
     "docs/itemized/figures/money-heist-05.2-data-lt-1080p-4k.webp": "c3f9552e6053afe35813606ac946173b53e8bf5fadf5c4698a9640b340bfe72e",
     "docs/itemized/figures/money-heist-05.2-data-lt-1080p.webp": "870c91387a3b094adeb4207fcb9ae53d68ebcb207dd8ca328fbb9b770a80fd18",
-    "docs/itemized/money-heist-05.2-sample-cache-audit.md": "5cd6d974a99172d1990534823453257f85ee0ab29f1785c7ee043eaab8d0adcc",
+    "docs/itemized/money-heist-05.2-sample-cache-audit.md": "d9cdd8da12343c29d4232ff97683c8021a9092b8993402200745f145b3b8b91e",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

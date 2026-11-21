@@ -6,7 +6,7 @@
     "wikidata_id": "Q85783044",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Made_for_Love_(TV_series)"
   },
-  "coverage_sha256": "6f5c31af6c55cd83a2ea13718e34fc3815da26722f2f55ae4d9be3065363941c",
+  "coverage_sha256": "bc0bd5f246c4ed4c0989473f1de4456621d0be33ce2dedf12e41f99d132cde26",
   "generated_at": "2026-09-10T16:22:41.545674+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/made-for-love-107-data-lt-1080p.webp": "4be249c69e3368fee31e38d1ca6b0c8036ac995ccff3b64f7c3d36e9c158c0ec",
     "docs/itemized/figures/made-for-love-107-downloads-by-day-day.svg": "99e955f001ec34e28ec5659262d6a9bd5559a6975a5c8db74460348cd2a619d6",
     "docs/itemized/figures/made-for-love-107-downloads-by-week-made-for-love-107-week.svg": "2cc0f0776f3f598eee3364981915822096368136abaacf21444014eba8ce54b2",
-    "docs/itemized/made-for-love-107-sample-cache-audit.md": "37c3cf3606aae94d5c7bab57ac067cf459ed2415f3d28c78d0f876d47d5a2d28",
+    "docs/itemized/made-for-love-107-sample-cache-audit.md": "d585793e49e8168e638cd5433326eccd675b258e2783d902a535bb9fecb10cba",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {
