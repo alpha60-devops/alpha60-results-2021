@@ -1,0 +1,820 @@
+{
+  "schema": "alpha60.annual-graph-continuation/1",
+  "year": 2021,
+  "source_year": 2020,
+  "source_revision": "ecf934838e9530b33762578fc10b5e68a54eca32",
+  "input_sha256": "6f9c0bfa90db4d69773ecc67bafe5df6bc1e0b7db01797a668d388cbf8537bc4",
+  "week_fields": [
+    "week_of_year",
+    "sample_week",
+    "downloaders"
+  ],
+  "series": {
+    "black-is-king": {
+      "title": "Black Is King",
+      "audit": "docs/itemized/black-is-king-sample-cache-audit.md",
+      "weekly_product": "data/json/black-is-king-week.json",
+      "weekly_blob": "b515adb0f3b2c39882796d2392d189ade1e9b5a6",
+      "weeks": [
+        [
+          1,
+          23,
+          2565816
+        ],
+        [
+          2,
+          24,
+          2609124
+        ],
+        [
+          3,
+          25,
+          2653943
+        ],
+        [
+          4,
+          26,
+          2689531
+        ]
+      ]
+    },
+    "demon-slayer-kimetsu-no-yaiba-the-movie-mugen-train": {
+      "title": "Demon Slayer Kimetsu No Yaiba The Movie Mugen Train",
+      "audit": "docs/itemized/demon-slayer-kimetsu-no-yaiba-the-movie-mugen-train-sample-cache-audit.md",
+      "weekly_product": "data/json/demon-slayer-kimetsu-no-yaiba-the-movie-mugen-train-week.json",
+      "weekly_blob": "6ee138f8291a88a3d7b58cd6d3d176b3818dece7",
+      "weeks": [
+        [
+          2,
+          5,
+          578202
+        ],
+        [
+          3,
+          6,
+          669781
+        ],
+        [
+          4,
+          7,
+          772150
+        ],
+        [
+          5,
+          8,
+          865050
+        ],
+        [
+          6,
+          9,
+          937037
+        ],
+        [
+          7,
+          10,
+          1010576
+        ],
+        [
+          8,
+          11,
+          1100523
+        ],
+        [
+          9,
+          12,
+          1192915
+        ],
+        [
+          10,
+          13,
+          1261288
+        ],
+        [
+          11,
+          14,
+          1332163
+        ],
+        [
+          12,
+          15,
+          1386531
+        ],
+        [
+          13,
+          16,
+          1446354
+        ],
+        [
+          14,
+          17,
+          1506738
+        ],
+        [
+          15,
+          18,
+          1559591
+        ],
+        [
+          16,
+          19,
+          1608411
+        ],
+        [
+          17,
+          20,
+          1680160
+        ],
+        [
+          18,
+          21,
+          3057689
+        ],
+        [
+          19,
+          22,
+          4669008
+        ],
+        [
+          20,
+          23,
+          6018246
+        ],
+        [
+          21,
+          24,
+          7301822
+        ],
+        [
+          22,
+          25,
+          8484386
+        ],
+        [
+          23,
+          26,
+          9523681
+        ],
+        [
+          24,
+          27,
+          10524855
+        ],
+        [
+          25,
+          28,
+          11909143
+        ],
+        [
+          26,
+          29,
+          13652310
+        ],
+        [
+          27,
+          30,
+          15072010
+        ],
+        [
+          28,
+          31,
+          16303824
+        ],
+        [
+          29,
+          32,
+          17266763
+        ],
+        [
+          30,
+          33,
+          18189815
+        ],
+        [
+          31,
+          34,
+          18922341
+        ],
+        [
+          32,
+          35,
+          19797950
+        ],
+        [
+          33,
+          36,
+          20617966
+        ],
+        [
+          34,
+          37,
+          21398552
+        ],
+        [
+          35,
+          38,
+          22147943
+        ],
+        [
+          36,
+          39,
+          22894255
+        ],
+        [
+          37,
+          40,
+          23632645
+        ],
+        [
+          38,
+          41,
+          24325537
+        ],
+        [
+          39,
+          42,
+          24701825
+        ],
+        [
+          40,
+          43,
+          25053566
+        ],
+        [
+          41,
+          44,
+          25400733
+        ],
+        [
+          42,
+          45,
+          25693864
+        ]
+      ]
+    },
+    "euphoria-special": {
+      "title": "Euphoria Special",
+      "audit": "docs/itemized/euphoria-special-sample-cache-audit.md",
+      "weekly_product": "data/json/euphoria-special-week.json",
+      "weekly_blob": "18b67f44f6561c22969b7e223b0817f6ad5268b0",
+      "weeks": [
+        [
+          1,
+          5,
+          569419
+        ],
+        [
+          2,
+          6,
+          643355
+        ],
+        [
+          3,
+          7,
+          718903
+        ],
+        [
+          4,
+          8,
+          972960
+        ],
+        [
+          5,
+          9,
+          1113629
+        ],
+        [
+          6,
+          10,
+          1232555
+        ],
+        [
+          7,
+          11,
+          1326067
+        ],
+        [
+          8,
+          12,
+          1405375
+        ],
+        [
+          9,
+          13,
+          1474379
+        ],
+        [
+          10,
+          14,
+          1535749
+        ],
+        [
+          11,
+          15,
+          1593173
+        ]
+      ]
+    },
+    "expanse-501": {
+      "title": "The Expanse",
+      "audit": "docs/itemized/expanse-501-sample-cache-audit.md",
+      "weekly_product": "data/json/expanse-501-week.json",
+      "weekly_blob": "e5884b1b4affa617bf1ee0f335abfc16e730d151",
+      "weeks": [
+        [
+          1,
+          4,
+          2147840
+        ],
+        [
+          2,
+          5,
+          2423691
+        ],
+        [
+          3,
+          6,
+          2653000
+        ],
+        [
+          4,
+          7,
+          2818191
+        ],
+        [
+          5,
+          8,
+          2950203
+        ],
+        [
+          6,
+          9,
+          3002579
+        ]
+      ]
+    },
+    "folklore": {
+      "title": "Folklore",
+      "audit": "docs/itemized/folklore-sample-cache-audit.md",
+      "weekly_product": "data/json/folklore-week.json",
+      "weekly_blob": "5c794dfca97e373dfc3caa24ea2e4fcb1b5f359e",
+      "weeks": [
+        [
+          1,
+          24,
+          2263766
+        ],
+        [
+          2,
+          25,
+          2354880
+        ],
+        [
+          3,
+          26,
+          2444368
+        ]
+      ]
+    },
+    "happiest-season": {
+      "title": "Happiest Season",
+      "audit": "docs/itemized/happiest-season-sample-cache-audit.md",
+      "weekly_product": "data/json/happiest-season-week.json",
+      "weekly_blob": "7c251dc37f79a0f70b116e64e056973993af68bb",
+      "weeks": [
+        [
+          1,
+          7,
+          2062085
+        ],
+        [
+          2,
+          8,
+          2205102
+        ],
+        [
+          3,
+          9,
+          2323303
+        ],
+        [
+          4,
+          10,
+          2406403
+        ]
+      ]
+    },
+    "mandalorian-208": {
+      "title": "The Mandalorian (mandalorian-208)",
+      "audit": "docs/itemized/mandalorian-208-sample-cache-audit.md",
+      "weekly_product": "data/json/mandalorian-208-week.json",
+      "weekly_blob": "0a7c12c62f6d4e9f7b5d662b04a94d674aa77ace",
+      "weeks": [
+        [
+          1,
+          3,
+          9738479
+        ],
+        [
+          2,
+          4,
+          11518295
+        ],
+        [
+          3,
+          5,
+          12880168
+        ],
+        [
+          4,
+          6,
+          14179513
+        ],
+        [
+          5,
+          7,
+          15304124
+        ],
+        [
+          6,
+          8,
+          16431841
+        ],
+        [
+          7,
+          9,
+          17240000
+        ],
+        [
+          8,
+          10,
+          18076753
+        ],
+        [
+          9,
+          11,
+          18731462
+        ],
+        [
+          10,
+          12,
+          19392939
+        ],
+        [
+          11,
+          13,
+          20098281
+        ],
+        [
+          12,
+          14,
+          20729086
+        ],
+        [
+          13,
+          15,
+          21441057
+        ],
+        [
+          14,
+          16,
+          22054190
+        ],
+        [
+          15,
+          17,
+          22534569
+        ],
+        [
+          16,
+          18,
+          22948756
+        ],
+        [
+          17,
+          19,
+          23500372
+        ],
+        [
+          18,
+          20,
+          23989972
+        ],
+        [
+          19,
+          21,
+          24506390
+        ],
+        [
+          20,
+          22,
+          25029029
+        ],
+        [
+          21,
+          23,
+          25550757
+        ],
+        [
+          22,
+          24,
+          26084567
+        ],
+        [
+          23,
+          25,
+          26626380
+        ],
+        [
+          24,
+          26,
+          27126192
+        ]
+      ]
+    },
+    "mulan": {
+      "title": "Mulan 2020",
+      "audit": "docs/itemized/mulan-sample-cache-audit.md",
+      "weekly_product": "data/json/mulan-week.json",
+      "weekly_blob": "e581cfe3b1f53b484632e79c3f6b146cbb480b0a",
+      "weeks": [
+        [
+          1,
+          18,
+          29898015
+        ],
+        [
+          2,
+          19,
+          30330057
+        ],
+        [
+          3,
+          20,
+          30723595
+        ],
+        [
+          4,
+          21,
+          31042031
+        ],
+        [
+          5,
+          22,
+          31311620
+        ],
+        [
+          6,
+          23,
+          31562851
+        ],
+        [
+          7,
+          24,
+          31707213
+        ],
+        [
+          8,
+          25,
+          31942353
+        ],
+        [
+          9,
+          26,
+          32167636
+        ]
+      ]
+    },
+    "songbird": {
+      "title": "Songbird",
+      "audit": "docs/itemized/songbird-sample-cache-audit.md",
+      "weekly_product": "data/json/songbird-week.json",
+      "weekly_blob": "1a5d4d934ee38a7416089a75a9d420d30823ae0c",
+      "weeks": [
+        [
+          1,
+          4,
+          1019713
+        ],
+        [
+          2,
+          5,
+          1222059
+        ],
+        [
+          3,
+          6,
+          1394155
+        ],
+        [
+          4,
+          7,
+          1571213
+        ],
+        [
+          5,
+          8,
+          1699552
+        ]
+      ]
+    },
+    "tenet": {
+      "title": "Tenet",
+      "audit": "docs/itemized/tenet-sample-cache-audit.md",
+      "weekly_product": "data/json/tenet-week.json",
+      "weekly_blob": "03e9d6cae48fa4eed51140a52ac5e314403e645b",
+      "weeks": [
+        [
+          1,
+          19,
+          16882909
+        ],
+        [
+          2,
+          20,
+          18544161
+        ],
+        [
+          3,
+          21,
+          20030567
+        ],
+        [
+          4,
+          22,
+          21409396
+        ],
+        [
+          5,
+          23,
+          22610216
+        ],
+        [
+          6,
+          24,
+          23781186
+        ],
+        [
+          7,
+          25,
+          24894277
+        ],
+        [
+          8,
+          26,
+          25918541
+        ]
+      ]
+    },
+    "vanguard": {
+      "title": "Vanguard",
+      "audit": "docs/itemized/vanguard-sample-cache-audit.md",
+      "weekly_product": "data/json/vanguard-week.json",
+      "weekly_blob": "209e6d9cd9659197e73dc23ed9ee5550e7fe7b3f",
+      "weeks": [
+        [
+          1,
+          14,
+          3720859
+        ],
+        [
+          2,
+          15,
+          4231626
+        ],
+        [
+          3,
+          16,
+          4686647
+        ],
+        [
+          4,
+          17,
+          5231717
+        ],
+        [
+          5,
+          18,
+          5633071
+        ],
+        [
+          6,
+          19,
+          5975730
+        ],
+        [
+          7,
+          20,
+          6269032
+        ],
+        [
+          8,
+          21,
+          6543003
+        ],
+        [
+          9,
+          22,
+          6812650
+        ],
+        [
+          10,
+          23,
+          7020028
+        ],
+        [
+          11,
+          24,
+          7269154
+        ],
+        [
+          12,
+          25,
+          7531869
+        ],
+        [
+          13,
+          26,
+          7753822
+        ]
+      ]
+    },
+    "wonder-woman-1984": {
+      "title": "Wonder Woman 1984",
+      "audit": "docs/itemized/wonder-woman-1984-sample-cache-audit.md",
+      "weekly_product": "data/json/wonder-woman-1984-week.json",
+      "weekly_blob": "0f46989c02e5b1d12addcd8270039488505cda68",
+      "weeks": [
+        [
+          1,
+          2,
+          13312397
+        ],
+        [
+          2,
+          3,
+          16286579
+        ],
+        [
+          3,
+          4,
+          18728194
+        ],
+        [
+          4,
+          5,
+          20597233
+        ],
+        [
+          5,
+          6,
+          22109475
+        ],
+        [
+          6,
+          7,
+          23414479
+        ],
+        [
+          7,
+          8,
+          24635414
+        ],
+        [
+          8,
+          9,
+          25686500
+        ],
+        [
+          9,
+          10,
+          26625502
+        ],
+        [
+          10,
+          11,
+          27509512
+        ],
+        [
+          11,
+          12,
+          28350273
+        ],
+        [
+          12,
+          13,
+          29187989
+        ],
+        [
+          13,
+          14,
+          29916879
+        ],
+        [
+          14,
+          15,
+          30602414
+        ]
+      ]
+    }
+  }
+}

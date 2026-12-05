@@ -1,10 +1,10 @@
 {
   "schema": "alpha60.results-annual-graph/1",
   "year": 2021,
-  "source_revision": "c89b5ddd8e1bda6f7b554ea7088fcf826d533a6a",
-  "input_sha256": "241e0bd5b34e5197954b452b41aee829a326c0c7cad067c89437964973be254c",
+  "source_revision": "3742ef54478014f9a15fe46bde9e480c995e9590",
+  "input_sha256": "cf642020b885db3aa5d52880fdf0511dc8aded669848de77d3d6e1f2364aef34",
   "generator_sha256": {
-    "annual_results_graph.py": "0c1b0be8659eda7fceea29e874837b787450e73d7eccec21a7828ad768d431dd",
+    "annual_results_graph.py": "1b81f19dea87695ead8505018a1bd4b1ba4448bad286d31a200fef52d4c62454",
     "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
     "izzi-weekly-graphs.cc": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
     "izzi_weekly_graphs.py": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
@@ -42,7 +42,7 @@
       50000000
     ]
   },
-  "observations": 896,
+  "observations": 1038,
   "coverage": {
     "archer-1201": {
       "audit": "docs/itemized/archer-1201-sample-cache-audit.html",
@@ -624,6 +624,106 @@
       "weeks": 10,
       "first_week": 18,
       "last_week": 27
+    },
+    "black-is-king": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/black-is-king-sample-cache-audit.html",
+      "title": "Black Is King",
+      "weeks": 4,
+      "first_week": 1,
+      "last_week": 4
+    },
+    "demon-slayer-kimetsu-no-yaiba-the-movie-mugen-train": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/demon-slayer-kimetsu-no-yaiba-the-movie-mugen-train-sample-cache-audit.html",
+      "title": "Demon Slayer Kimetsu No Yaiba The Movie Mugen Train",
+      "weeks": 41,
+      "first_week": 2,
+      "last_week": 42
+    },
+    "euphoria-special": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/euphoria-special-sample-cache-audit.html",
+      "title": "Euphoria Special",
+      "weeks": 11,
+      "first_week": 1,
+      "last_week": 11
+    },
+    "expanse-501": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/expanse-501-sample-cache-audit.html",
+      "title": "The Expanse",
+      "weeks": 6,
+      "first_week": 1,
+      "last_week": 6
+    },
+    "folklore": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/folklore-sample-cache-audit.html",
+      "title": "Folklore",
+      "weeks": 3,
+      "first_week": 1,
+      "last_week": 3
+    },
+    "happiest-season": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/happiest-season-sample-cache-audit.html",
+      "title": "Happiest Season",
+      "weeks": 4,
+      "first_week": 1,
+      "last_week": 4
+    },
+    "mandalorian-208": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/mandalorian-208-sample-cache-audit.html",
+      "title": "The Mandalorian (mandalorian-208)",
+      "weeks": 24,
+      "first_week": 1,
+      "last_week": 24
+    },
+    "mulan": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/mulan-sample-cache-audit.html",
+      "title": "Mulan 2020",
+      "weeks": 9,
+      "first_week": 1,
+      "last_week": 9
+    },
+    "songbird": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/songbird-sample-cache-audit.html",
+      "title": "Songbird",
+      "weeks": 5,
+      "first_week": 1,
+      "last_week": 5
+    },
+    "tenet": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/tenet-sample-cache-audit.html",
+      "title": "Tenet",
+      "weeks": 8,
+      "first_week": 1,
+      "last_week": 8
+    },
+    "vanguard": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/vanguard-sample-cache-audit.html",
+      "title": "Vanguard",
+      "weeks": 13,
+      "first_week": 1,
+      "last_week": 13
+    },
+    "wonder-woman-1984": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/wonder-woman-1984-sample-cache-audit.html",
+      "title": "Wonder Woman 1984",
+      "weeks": 14,
+      "first_week": 1,
+      "last_week": 14
+    }
+  },
+  "sources": {
+    "2021": {
+      "revision": "3742ef54478014f9a15fe46bde9e480c995e9590",
+      "input_sha256": "241e0bd5b34e5197954b452b41aee829a326c0c7cad067c89437964973be254c",
+      "series": 83,
+      "observations": 896
+    },
+    "2020": {
+      "revision": "ecf934838e9530b33762578fc10b5e68a54eca32",
+      "input_sha256": "6f9c0bfa90db4d69773ecc67bafe5df6bc1e0b7db01797a668d388cbf8537bc4",
+      "snapshot": "resources/year-2021-annual-graph-from-2020.json",
+      "snapshot_sha256": "761180e7dba2a3400a65414fb9fe57b8f71c69047e43e561fbe90cab08d48fc1",
+      "series": 12,
+      "observations": 142
     }
   }
 }
